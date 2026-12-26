@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live_model: marks tests that load real Hugging Face embedding/reranker models (deselect with '-m \"not live_model\"')",
+    "live_ollama: marks tests that require a running local Ollama server",
+]

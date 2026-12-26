@@ -1,0 +1,33 @@
+# Git & local checkpoints
+.git/
+.gitignore
+legacy_backup/
+
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime storage & legacy data
+storage/
+chroma_db/
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Tests, docs, & IDE files
+tests/
+test_*.py
+docs/
+README.md
+.vscode/
+.idea/
+*.log
